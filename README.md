@@ -2,7 +2,7 @@
 
 [![Publish](https://github.com/shouryan01/google-tasks-desktop/actions/workflows/main.yml/badge.svg?branch=main)](https://github.com/shouryan01/google-tasks-desktop/actions/workflows/main.yml)
 
-(NOTE: The current build is failing after upgrading to Tauri v2. This is because my Apple Developer account expired so if I successfully build, I will lose Apple account signing. There is no functionality change in Tauri v2 so I let it be)
+GitHub Actions publishes installers and release notes when a new app version is pushed to `main`. macOS installers use ad hoc signing and lack Apple notarization.
 
 ## Demo Screenshot
 <img width="1512" alt="Screen Shot 2023-05-31 at 9 58 13 PM" src="https://github.com/shouryan01/Google-Tasks-Desktop/assets/32345320/bee79572-7080-4730-aaa0-fb9874b98fba">
@@ -13,7 +13,14 @@ I am a heavy user of Google Tasks. I love the easy integration between all the G
 
 ## Resource Use
 
-This is no comparison. An optimized-native M1 Mac app vs Google Chrome? Not fair. To make it more fair, Google Chrome is an unused browser (I use Firefox!). EVEN then, Google Tasks running as a sidebar app in Gmail uses 10x more memory and 6x more CPU than Google Tasks Desktop.
+The screenshots below show an M1 Mac comparison of the Google Tasks sidebar in Gmail running in Chrome and Google Tasks Desktop. The desktop measurements are the baseline for the reported ratios.
+
+| Resource | Google Tasks in Gmail (Chrome) | Google Tasks Desktop |
+| --- | ---: | ---: |
+| CPU usage | About 6× | 1× |
+| Memory usage | About 10× | 1× |
+
+These measurements are from the original screenshot comparison. They predate the switch to the full Google Tasks board in the desktop app.
 
 ### CPU Comparison
 

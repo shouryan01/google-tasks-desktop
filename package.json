@@ -1,15 +1,15 @@
 {
   "name": "google-tasks-desktop",
   "private": true,
-  "version": "0.1.3",
+  "version": "0.1.4",
   "type": "module",
   "scripts": {
     "tauri": "tauri"
   },
   "devDependencies": {
-    "@tauri-apps/cli": "^2.0.4"
+    "@tauri-apps/cli": "^2.13.1"
   },
   "dependencies": {
-    "@tauri-apps/plugin-shell": "~2"
+    "@tauri-apps/plugin-shell": "^2.6.0"
   }
 }

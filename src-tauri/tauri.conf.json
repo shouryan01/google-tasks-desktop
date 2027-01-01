@@ -1,9 +1,4 @@
 {
-  "build": {
-    "beforeDevCommand": "",
-    "beforeBuildCommand": "",
-    "frontendDist": "../src"
-  },
   "bundle": {
     "active": true,
     "targets": "all",
@@ -15,18 +10,18 @@
       "icons/icon.ico"
     ]
   },
-  "productName": "Google Tasks",
-  "mainBinaryName": "Google Tasks",
-  "version": "0.1.3",
+  "productName": "Google Tasks Desktop",
+  "mainBinaryName": "Google Tasks Desktop",
+  "version": "0.1.4",
   "identifier": "com.shouryannikam.dev",
   "plugins": {},
   "app": {
-    "withGlobalTauri": true,
     "windows": [
       {
+        "url": "https://tasks.google.com/embed/?origin=https%3A%2F%2Fcalendar.google.com&fullWidth=1&authuser=user%40gmail.com",
         "fullscreen": false,
         "resizable": true,
-        "title": "Google Tasks",
+        "title": "Google Tasks Desktop",
         "width": 800,
         "height": 600
       }
